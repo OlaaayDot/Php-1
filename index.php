@@ -36,6 +36,40 @@
                 </td>
             </tr>
             <tr>
+                <td>Age</td>
+                <td>
+                    <input type="number" name="age" placeholder="Enter Age" required />
+                </td>
+            </tr>
+            <tr>
+                <td>Gender</td>
+                <td>
+                    <select name="gender" id="gender">
+                        <option value="" disabled selected>Select Gender</option>
+                        <option value="Male">Male</option>
+                        <option value="Female">Female</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td>Email</td>
+                <td>
+                    <input type="email" name="email" placeholder="Enter Email" required />
+                </td>
+            </tr>
+            <tr>
+                <td>Address</td>
+                <td>
+                    <input type="text" name="address" placeholder="Enter Address" required />
+                </td>
+            </tr>
+            <tr>
+                <td>Phone Number (63+)</td>
+                <td>
+                    <input type="tel" name="phone" placeholder="Enter Phone Number" pattern="[0-9]{11}" required />
+                </td>
+            </tr>
+            <tr>
                 <td></td>
                 <td>
                     <input type="submit" value="Submit Data">
@@ -66,6 +100,40 @@
                 <td>Last Name</td>
                 <td>
                     <input type="text" name="lname" placeholder="Enter Last Name" required />
+                </td>
+            </tr>
+            <tr>
+                <td>Age</td>
+                <td>
+                    <input type="number" name="age" placeholder="Enter Age" required />
+                </td>
+            </tr>
+            <tr>
+                <td>Gender</td>
+                <td>
+                    <select name="gender" id="gender">
+                        <option value="" disabled selected>Select Gender</option>
+                        <option value="male">Male</option>
+                        <option value="female">Female</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td>Email</td>
+                <td>
+                    <input type="email" name="email" placeholder="Enter Email" required />
+                </td>
+            </tr>
+            <tr>
+                <td>Address</td>
+                <td>
+                    <input type="text" name="address" placeholder="Enter Address" required />
+                </td>
+            </tr>
+            <tr>
+                <td>Phone Number (63+)</td>
+                <td>
+                    <input type="tel" name="phone" placeholder="Enter Phone Number" pattern="[0-9]{11}" required />
                 </td>
             </tr>
             <tr>
